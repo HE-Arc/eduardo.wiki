@@ -2,4 +2,4 @@ Welcome to the eduardo.ch wiki!
 
 
 * [Cahier des Charges](Cahier-des-charges)
-* [Spécifications](Spécifications détaillées)
+* [Spécifications détaillées](Spécifications détaillées)
