@@ -9,7 +9,7 @@ Voici les maquettes créées pour notre site web. Nous allons essayer de s'y ten
 ### Panier
 ![Panier](https://user-images.githubusercontent.com/44806692/74719393-3a69a300-5234-11ea-99af-f5bc39ad5f2a.png)
 ### Envoi
-![Envoi](https://user-images.githubusercontent.com/44806692/74719389-39387600-5234-11ea-92aa-cf77250bb94c.png)
+![Envoi](https://user-images.githubusercontent.com/44806692/74720287-d516b180-5235-11ea-8195-df9009a4d1d9.png)
 ### Produit
 ![Product](https://user-images.githubusercontent.com/44806692/74720249-c3cda500-5235-11ea-9575-476ccc457442.png)
 ### Profil
