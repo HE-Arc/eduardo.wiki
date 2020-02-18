@@ -1,7 +1,7 @@
 Voici les maquettes créées pour notre site web. Nous allons essayer de s'y tenir au maximum, mais des modifications peuvent avoir lieu (elles seront justifiées par la suite du projet). Les maquettes ont été faites sur le site moqups.com
 
 ### Page accueil
-![Home](https://user-images.githubusercontent.com/44806692/74719390-39d10c80-5234-11ea-98f0-8377529b7266.png)
+![Home](https://user-images.githubusercontent.com/44806692/74720451-1f982e00-5236-11ea-9599-5541c9874a21.png)
 ### Login
 ![Login](https://user-images.githubusercontent.com/44806692/74719391-39d10c80-5234-11ea-83c3-5a5c03a008bc.png)
 ### Paiement
