@@ -7,8 +7,8 @@ Site d'achat-vente de produits divers. Un utilisateur peut, lorsqu'il est connec
 * Système d'achat et vente
 * Traitement des articles
    * Visualisation d'articles spécifiques
-   * Sélection d'articles
-   * Filtrage
+   * Recherche d'article 
+   * Filtrage des articles 
 * Système de gestion des achats en ligne (achats réels)
 * Interface graphique
 
