@@ -1,0 +1,22 @@
+Voici les maquettes créées pour notre site web. Nous allons essayer de s'y tenir au maximum, mais des modifications peuvent avoir lieu (elles seront justifiées par la suite du projet). Les maquettes ont été faites sur le site moqups.com
+
+### Page accueil
+![Home](https://user-images.githubusercontent.com/44806692/74719390-39d10c80-5234-11ea-98f0-8377529b7266.png)
+### Login
+![Login](https://user-images.githubusercontent.com/44806692/74719391-39d10c80-5234-11ea-83c3-5a5c03a008bc.png)
+### Paiement
+![Paiement](https://user-images.githubusercontent.com/44806692/74719392-3a69a300-5234-11ea-96a2-a9d910bc3584.png)
+### Panier
+![Panier](https://user-images.githubusercontent.com/44806692/74719393-3a69a300-5234-11ea-99af-f5bc39ad5f2a.png)
+### Envoi
+![Envoi](https://user-images.githubusercontent.com/44806692/74719389-39387600-5234-11ea-92aa-cf77250bb94c.png)
+### Produit
+![Product](https://user-images.githubusercontent.com/44806692/74719394-3b023980-5234-11ea-8056-a2fc6f59ecb2.png)
+### Profil
+![Profil](https://user-images.githubusercontent.com/44806692/74719395-3b023980-5234-11ea-8527-efcab907b797.png)
+### Shop
+![Shop](https://user-images.githubusercontent.com/44806692/74719396-3b9ad000-5234-11ea-8aec-f180929ec192.png)
+### Création de compte
+![SignUp](https://user-images.githubusercontent.com/44806692/74719397-3b9ad000-5234-11ea-9865-2e651bbf1b81.png)
+### Vendre article
+![VendreArticle](https://user-images.githubusercontent.com/44806692/74719398-3c336680-5234-11ea-8ded-a30ba564f0af.png)
