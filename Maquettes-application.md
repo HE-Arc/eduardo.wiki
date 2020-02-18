@@ -15,7 +15,7 @@ Voici les maquettes créées pour notre site web. Nous allons essayer de s'y ten
 ### Profil
 ![Profil](https://user-images.githubusercontent.com/44806692/74719395-3b023980-5234-11ea-8527-efcab907b797.png)
 ### Shop
-![Shop](https://user-images.githubusercontent.com/44806692/74720132-941e9d00-5235-11ea-92db-a2b643470b59.png)
+![Shop](https://user-images.githubusercontent.com/44806692/74720207-af89a800-5235-11ea-9af6-007b70c82cad.png)
 ### Création de compte
 ![SignUp](https://user-images.githubusercontent.com/44806692/74720029-62a5d180-5235-11ea-8fa7-5d9e928357f1.png)
 ### Vendre article
