@@ -5,9 +5,9 @@ Voici les maquettes créées pour notre site web. Nous allons essayer de s'y ten
 ### Login
 ![Login](https://user-images.githubusercontent.com/44806692/74719391-39d10c80-5234-11ea-83c3-5a5c03a008bc.png)
 ### Paiement
-![Paiement](https://user-images.githubusercontent.com/44806692/74719392-3a69a300-5234-11ea-96a2-a9d910bc3584.png)
+![Paiement](https://user-images.githubusercontent.com/44806692/74720378-fecfd880-5235-11ea-97cc-af0282074ef4.png)
 ### Panier
-![Panier](https://user-images.githubusercontent.com/44806692/74719393-3a69a300-5234-11ea-99af-f5bc39ad5f2a.png)
+![Panier](https://user-images.githubusercontent.com/44806692/74720350-f11a5300-5235-11ea-9843-ab514ed66d1e.png)
 ### Envoi
 ![Envoi](https://user-images.githubusercontent.com/44806692/74720287-d516b180-5235-11ea-8195-df9009a4d1d9.png)
 ### Produit
