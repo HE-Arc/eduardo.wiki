@@ -15,6 +15,7 @@ NB : Dans un but idéal on aura un achat à 3 étapes (fonctionnalité secondair
 ![Product](https://user-images.githubusercontent.com/44806692/74720249-c3cda500-5235-11ea-9575-476ccc457442.png)
 ### Profil
 ![Profil](https://user-images.githubusercontent.com/44806692/74719395-3b023980-5234-11ea-8527-efcab907b797.png)
+NB : après discussion avec Monsieur Grünenwald, il n'est pas sûr qu'on fasse cette interface, car elle apporte peu de choses en plus.
 ### Shop
 ![Shop](https://user-images.githubusercontent.com/44806692/74720207-af89a800-5235-11ea-9af6-007b70c82cad.png)
 ### Création de compte
