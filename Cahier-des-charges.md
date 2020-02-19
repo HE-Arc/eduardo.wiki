@@ -1,14 +1,12 @@
+
+** Création d'un compte
 # Cahier des charges
 ## Principe du site
 Site d'achat-vente de produits divers. Un utilisateur peut, lorsqu'il est connecté, mettre en vente des produits et en acheter. 
 
 ## Objectifs principaux
-* Gestion de profils
-** Création d'un compte
-** Modification des informations de son compte
-* Système d'achat et vente
-** Publication d'une vente
-** Retrait d'un article vendu
+* Gestion de profils (création,modification)
+* Système d'achat et vente (publication,retrait,vente)
 * Traitement des articles
    * Visualisation d'articles spécifiques
    * Recherche d'article 
