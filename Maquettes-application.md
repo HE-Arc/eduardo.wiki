@@ -10,7 +10,7 @@ Voici les maquettes créées pour notre site web. Nous allons essayer de s'y ten
 ![Paiement](https://user-images.githubusercontent.com/44806692/74720378-fecfd880-5235-11ea-97cc-af0282074ef4.png)
 ### Envoi
 ![Envoi](https://user-images.githubusercontent.com/44806692/74720287-d516b180-5235-11ea-8195-df9009a4d1d9.png)
-NB : Dans un but idéal on aura un achat à 3 étapes (fonctionnalité secondaire). Nous allons d'abord faire un achat à 1 étape (ajout dans panier et confirmation, sans mettre moyen de paiement, adresse,...)
+NB : Dans un but idéal on aura un achat à 3 étapes (fonctionnalité secondaire). Nous allons d'abord faire un achat à 1 étape (ajout dans panier et confirmation, sans mettre moyen de paiement, adresse,...). Donc on aura la partie **Panier** dans un premier temps, et si possible la partie **Envoi** et **Paiement** seront implémentées par la suite.
 ### Produit
 ![Product](https://user-images.githubusercontent.com/44806692/74720249-c3cda500-5235-11ea-9575-476ccc457442.png)
 ### Profil
