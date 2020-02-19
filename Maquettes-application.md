@@ -4,12 +4,13 @@ Voici les maquettes créées pour notre site web. Nous allons essayer de s'y ten
 ![Home](https://user-images.githubusercontent.com/44806692/74720451-1f982e00-5236-11ea-9599-5541c9874a21.png)
 ### Login
 ![Login](https://user-images.githubusercontent.com/44806692/74719391-39d10c80-5234-11ea-83c3-5a5c03a008bc.png)
-### Paiement
-![Paiement](https://user-images.githubusercontent.com/44806692/74720378-fecfd880-5235-11ea-97cc-af0282074ef4.png)
 ### Panier
 ![Panier](https://user-images.githubusercontent.com/44806692/74720350-f11a5300-5235-11ea-9843-ab514ed66d1e.png)
+### Paiement
+![Paiement](https://user-images.githubusercontent.com/44806692/74720378-fecfd880-5235-11ea-97cc-af0282074ef4.png)
 ### Envoi
 ![Envoi](https://user-images.githubusercontent.com/44806692/74720287-d516b180-5235-11ea-8195-df9009a4d1d9.png)
+NB : Dans un but idéal on aura un achat à 3 étapes (fonctionnalité secondaire). Nous allons d'abord faire un achat à 1 étape (ajout dans panier et confirmation, sans mettre moyen de paiement, adresse,...)
 ### Produit
 ![Product](https://user-images.githubusercontent.com/44806692/74720249-c3cda500-5235-11ea-9575-476ccc457442.png)
 ### Profil
