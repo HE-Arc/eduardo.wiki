@@ -17,7 +17,6 @@ Site d'achat-vente de produits divers. Un utilisateur peut, lorsqu'il est connec
 * Interface graphique
 
 ## Objectifs secondaires
-* Messagerie
 * Interface responsive
 * Achat à 3 etapes
 * Utilisation de Stripe
